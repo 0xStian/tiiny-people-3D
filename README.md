@@ -100,7 +100,8 @@ chance.)*
 are the model's own.)*
 
 - **As one of them.** Lead someone and press **Walk**: you see through her eyes. Click where she should go, or use the
-  keys. She walks as fast as the world walks anyone, round trees and houses, never into the water or up a cliff.
+  keys. She keeps to a walking pace, whatever the town's speed, and goes round trees and houses, never into the water or
+  up a cliff.
 - **Talk as long as you like.** Walk up to anyone and type what you want to say. They answer every line in their own
   manner, and remember the talk.
 - **In at the door.** A house opens when you come to its door, and inside are its room and its people. From above you can
