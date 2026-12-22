@@ -1,0 +1,35 @@
+# Tiiny People 3D on a machine that is always on: a home server, a NAS or a Raspberry Pi.
+#   Start:   docker compose up -d     in the project's folder, then open http://<this machine's address>:8781/ on any
+#            device of your network
+#   Update:  docker compose pull && docker compose up -d
+#   Stop:    docker compose down      (the town waits where it is, and goes on at the next start)
+# Every device that reaches the page can do everything there, and there is no password: a container has no screen of
+# its own, so nobody would be "the computer that runs the town". More in the guide: docs/GUIDE.md, "In a container".
+services:
+  tiiny-people-3d:
+    image: ghcr.io/0xstian/tiiny-people-3d:latest
+    build: .                          # where the image above can't be had, it is built from the project's folder
+                                      # (to build it anyway, from files you changed: docker compose up -d --build)
+    container_name: tiiny-people-3d
+    # Host networking (Linux): the town finds your Tiiny on the network by itself, and your devices reach the page at
+    # this machine's address, port 8781.
+    network_mode: host
+    restart: unless-stopped
+    stop_grace_period: 1m             # time to give the models back to the Tiiny when the town stops
+    volumes:
+      - ./tiiny-people-3d-data:/data:z   # the worlds, and the login to the Tiiny
+                                      # (:z lets the container use it where SELinux is on, like Fedora; ignored elsewhere)
+      # If Tiiny's own tool is set up on this machine, the town can share its login (else: log in on the page, under
+      # Tiiny). With sudo, write your home folder out: /home/you/.local/tiiny
+      # - ~/.local/tiiny:/data/tiiny:z
+    # environment:
+    #   - TIINY_PEOPLE_PORT=8781      # another port for the page (with host networking)
+    #   - PUID=1000                   # whose files these are (run `id` to see yours). Left out, it is the owner of
+    #   - PGID=1000                   # the folders above; in rootless Docker or Podman, you.
+    # command: ["--world", "Riverside"]   # always this world (made at the first start); left out, the welcome page
+                                          # opens first, and after that the town goes on with the world that ran last
+
+    # Without host networking (Docker Desktop on macOS and Windows has none): take out network_mode above and publish
+    # the port instead. The town can't look for your Tiiny then: type its address on the welcome page, under Tiiny.
+    # ports:
+    #   - "8781:8781"                 # "127.0.0.1:8781:8781" keeps the page to this machine

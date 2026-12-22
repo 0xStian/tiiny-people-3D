@@ -1,0 +1,50 @@
+/* A place out on the land, as the town knows it: who found it and when, where it lies, what it is good for, and who
+   has been there since. (Of a place nobody has found the page is told nothing.) */
+import { A, el, bus, get, when, cap, plural } from '../util.js';
+import { icon } from '../icons.js';
+import { chip } from '../faces.js';
+import { openCard, cardOn } from './base.js';
+import { lookAt, setHeld, pictured } from '../world.js';
+import { cameo } from './base.js';
+
+let me = null;
+const TALL = new Set(['crag', 'greattree', 'beetree']);      // (what stands high gets a higher picture)
+
+export async function openPlace(id) {
+  const card = openCard('left', 'place:' + id, {title: '…', ic: 'compass', onClose: () => { if (me && me.card === card) { me = null; setHeld(null); } }});
+  me = {id, card, sig: ''};
+  setHeld({place: id});
+  await refresh();
+}
+async function refresh() {
+  const mine = me; if (!mine) return;
+  const d = await get(`/api/place?id=${mine.id}&t=${A.live ? 'live' : A.cur.t}`);
+  if (me !== mine) return;
+  if (!d.id) { mine.card.el.querySelector('h2').replaceChildren(icon('compass', 22), 'A place out on the land'); mine.card.body.replaceChildren(el('p', 'empty', 'At this moment nobody had found it yet.')); mine.sig = ''; return; }
+  const sig = JSON.stringify([d, A.cur.clock.season, Math.round(((A.cur.sky || {}).snow || 0) * 4)]);
+  if (sig === mine.sig) return;
+  mine.sig = sig;
+  mine.card.el.querySelector('h2').replaceChildren(icon('compass', 22), d.name || cap(d.a));
+  const where = `${d.way ? `to the ${d.way} of the town` : 'close to the town'}, ${plural(d.far, 'step')} from its middle`;
+  mine.pic = mine.pic || cameo(`${cap(d.a)} as it looks now`, TALL.has(d.kind) ? 200 : 160); pictured({place: mine.id}, mine.pic);
+  const out = [mine.pic, el('p', 'muted', `${cap(d.a)}${d.name ? '' : ', which has no name yet'}, ${where}.`)];
+  const show = el('button', 'btn small', icon('eye', 15), 'Show me'); show.type = 'button'; show.onclick = () => lookAt({place: mine.id}, 1.6);
+  out.push(el('p', '', show));
+  out.push(el('h3', '', 'Found by'), el('div', 'chips', chip(d.by), el('span', 'muted', `on ${when(d.t)}`)));
+  if (d.name && d.named_by) out.push(el('p', 'muted', `${A.names[d.named_by] || 'Its finder'} gave it its name.`));
+  out.push(el('h3', '', 'What it is good for'), el('p', '', d.gives));
+  if (d.relic) out.push(el('h3', '', 'What was found there'), el('div', 'chips', chip(d.relic.by), el('span', 'muted', `found ${d.relic.what}, on ${when(d.relic.t)}`)));      // (8.4)
+  if (d.stock) {
+    const [left, of, what] = d.stock, fill = el('b'); fill.style.width = `${left / of * 100}%`; fill.style.background = 'var(--sun)';
+    out.push(el('div', 'need', icon(what === 'food' ? 'berry' : 'stone', 18), el('div', 'meter', fill), el('span', '', d.kind === 'beetree' ? (left ? `${left} of ${of} honey to take` : 'the comb is empty for now') : left ? `${left} of ${of} loose stones left` : 'the loose stones are all carried off')));
+  }
+  if (d.kind !== 'stones' && d.kind !== 'beetree') {
+    out.push(el('h3', '', 'Who has been there'));
+    if (d.been.length) for (const v of d.been) out.push(el('div', 'house', chip(v.bot), el('span', 'muted', `${v.n === 1 ? 'once' : v.n === 2 ? 'twice' : v.n + ' times'}, last on ${when(v.t)}`)));
+    else out.push(el('p', 'muted', 'Nobody has gone out there since it was found.'));
+  }
+  const top = mine.card.body.scrollTop;
+  mine.card.body.replaceChildren(...out);
+  mine.card.body.scrollTop = top;
+}
+bus.on('frame', () => { if (me && cardOn('left') === me.card && (A.cur.t % 5 === 0 || !A.live)) refresh(); });
