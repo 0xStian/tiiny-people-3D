@@ -92,6 +92,8 @@ jobs:
           docker compose down
 
   # Tiiny People 3D was built and tried on Linux. Its unit tests have to pass on macOS and Windows too.
+  # (The Mac is one with an Intel processor. GitHub is often short of its ARM ones, `macos-latest`, and drops a job that
+  # got no machine in 15 minutes, so that the tests looked failed without having run.)
   elsewhere:
     name: ${{ matrix.os }}
     runs-on: ${{ matrix.os }}
@@ -99,7 +101,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [macos-latest, windows-latest]
+        os: [macos-26-intel, windows-latest]
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
