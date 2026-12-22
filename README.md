@@ -15,11 +15,11 @@ You watch a camp become a walled town. Or you walk in and talk to them.
 
 </div>
 
-https://github.com/user-attachments/assets/48f71e47-09dc-475b-96f7-09ea35610b58
+https://github.com/user-attachments/assets/adf46d3c-c7fd-4460-b3fe-dfdc6fc71f73
 
 <div align="center">
 
-*The trailer: 94 seconds, with a narrator and music. The player starts muted, so turn the sound on.<br>
+*The trailer: a minute and a half, with a narrator and music. The player starts muted, so turn the sound on.<br>
 Every picture in it was drawn by the game; the scenes are staged, and finished like a film.*
 
 </div>
@@ -31,20 +31,20 @@ them.
 
 <table>
 <tr>
-<td width="50%"><img src="docs/images/3d-town.jpg" alt="A town from above on a summer evening: brick houses round a fire, fields, sheep in their pens, a forest at its edge, and a stone wall with towers that climbs over the hills"><br><b>A walled town on a summer evening.</b> Nineteen people live here. The paths are where they walk most.</td>
-<td width="50%"><img src="docs/images/3d-feast.jpg" alt="After sunset the whole town dances round a high fire with arms raised, under paper lanterns on strings"><br><b>A wedding.</b> The town dances round its fire under paper lanterns, each in the colour that is theirs.</td>
+<td width="50%" valign="top"><img src="docs/images/3d-town.jpg" alt="A town from above on a summer evening: brick houses round a fire, fields, sheep in their pens, a forest at its edge, and a stone wall with towers that climbs over the hills"><br><b>A walled town on a summer evening.</b> Nineteen people live here. The paths are where they walk most.</td>
+<td width="50%" valign="top"><img src="docs/images/3d-feast.jpg" alt="After sunset the whole town dances round a high fire with arms raised, under paper lanterns on strings"><br><b>A wedding.</b> The town dances round its fire under paper lanterns, each in the colour that is theirs.</td>
 </tr>
 <tr>
-<td width="50%"><img src="docs/images/3d-people.jpg" alt="An evening before a small brick house with a blue door: a man plays the lute and a child dances to it, two people talk, a woman in a straw hat carries logs home on her back"><br><b>An evening before the house.</b> No two people look the same, and what they carry is what they are at.</td>
-<td width="50%"><img src="docs/images/3d-inside.jpg" alt="A house of two floors, looked into at night: the family is asleep upstairs, and a candle burns on the table"><br><b>Look inside.</b> The roof fades away, and there is the room with whoever is in it.</td>
+<td width="50%" valign="top"><img src="docs/images/3d-people.jpg" alt="An evening before a small brick house with a blue door: a man plays the lute and a child dances to it, two people talk, a woman in a straw hat carries logs home on her back"><br><b>An evening before the house.</b> No two people look the same, and what they carry is what they are at.</td>
+<td width="50%" valign="top"><img src="docs/images/3d-inside.jpg" alt="A house of two floors, looked into at night: the family is asleep upstairs, and a candle burns on the table"><br><b>Look inside.</b> The roof fades away, and there is the room with whoever is in it.</td>
 </tr>
 <tr>
-<td width="50%"><img src="docs/images/3d-autumn.jpg" alt="A town behind its wall in autumn: a gate stands open, fields and houses, and behind them a forest in yellow, orange and red"><br><b>Autumn.</b> The last harvest before the snow, and the gate still stands open.</td>
-<td width="50%"><img src="docs/images/3d-winter.jpg" alt="A town at dusk in winter: snow on the roofs, long blue shadows, a frozen lake, a forest white with frost"><br><b>Winter.</b> The lake is frozen, food runs short, and on some nights there are wolves.</td>
+<td width="50%" valign="top"><img src="docs/images/3d-autumn.jpg" alt="A town behind its wall in autumn: a gate stands open, fields and houses, and behind them a forest in yellow, orange and red"><br><b>Autumn.</b> The last harvest before the snow, and the gate still stands open.</td>
+<td width="50%" valign="top"><img src="docs/images/3d-winter.jpg" alt="A town at dusk in winter: snow on the roofs, long blue shadows, a frozen lake, a forest white with frost"><br><b>Winter.</b> The lake is frozen, food runs short, and on some nights there are wolves.</td>
 </tr>
 <tr>
-<td width="50%"><img src="docs/images/3d-lake.jpg" alt="A young town by a wide lake in evening light: timber houses on the shore, a well, a pen with sheep, a field of vegetables"><br><b>Another land, another town.</b> This one settled by a lake. A stranger waits by the fire to ask whether she may stay.</td>
-<td width="50%"><img src="docs/images/3d-mill.jpg" alt="A windmill of stone and boards with an oven in its side and loaves on a table before it, on a meadow under a mountain"><br><b>The mill and bakery,</b> one of the four great works a city can take on.</td>
+<td width="50%" valign="top"><img src="docs/images/3d-lake.jpg" alt="A young town by a wide lake in evening light: timber houses on the shore, a well, a pen with sheep, a field of vegetables"><br><b>Another land, another town.</b> This one settled by a lake. A stranger waits by the fire to ask whether she may stay.</td>
+<td width="50%" valign="top"><img src="docs/images/3d-mill.jpg" alt="A windmill of stone and boards with an oven in its side and loaves on a table before it, on a meadow under a mountain"><br><b>The mill and bakery,</b> one of the four great works a city can take on.</td>
 </tr>
 </table>
 
@@ -68,12 +68,12 @@ it runs by itself, day and night, for as long as you let it.
 
 <table>
 <tr>
-<td width="50%"><img src="docs/images/3d-day-1.jpg" alt="Day 1: a meadow between forests, two small shelters, a third and a store being built, ten people"><br><b>Day 1, a camp.</b> Ten founders, two shelters, and a store half built.</td>
-<td width="50%"><img src="docs/images/3d-day-7.jpg" alt="Day 7: seven houses, shelters, fields and a tavern round a fire place, with a lookout tower above them"><br><b>Day 7, a village.</b> The first houses of their own, fields, a store, a tavern and a lookout.</td>
+<td width="50%" valign="top"><img src="docs/images/3d-day-1.jpg" alt="Day 1: a meadow between forests, two small shelters, a third and a store being built, ten people"><br><b>Day 1, a camp.</b> Ten founders, two shelters, and a store half built.</td>
+<td width="50%" valign="top"><img src="docs/images/3d-day-7.jpg" alt="Day 7: seven houses, shelters, fields and a tavern round a fire place, with a lookout tower above them"><br><b>Day 7, a village.</b> The first houses of their own, fields, a store, a tavern and a lookout.</td>
 </tr>
 <tr>
-<td width="50%"><img src="docs/images/3d-day-18.jpg" alt="Day 18: more and larger houses, a smithy, a kiln, gardens, and a stone wall with a gate that climbs over the hill behind the town"><br><b>Day 18, a town.</b> A smithy, a kiln, a well, and a wall that follows the hill.</td>
-<td width="50%"><img src="docs/images/3d-day-40.jpg" alt="Day 40: fourteen houses, most of them of brick with two floors, paths between all of them, the wall with its towers"><br><b>Day 40.</b> Nineteen people, fourteen houses, most of them of brick by now.</td>
+<td width="50%" valign="top"><img src="docs/images/3d-day-18.jpg" alt="Day 18: more and larger houses, a smithy, a kiln, gardens, and a stone wall with a gate that climbs over the hill behind the town"><br><b>Day 18, a town.</b> A smithy, a kiln, a well, and a wall that follows the hill.</td>
+<td width="50%" valign="top"><img src="docs/images/3d-day-40.jpg" alt="Day 40: fourteen houses, most of them of brick with two floors, paths between all of them, the wall with its towers"><br><b>Day 40.</b> Nineteen people, fourteen houses, most of them of brick by now.</td>
 </tr>
 </table>
 
